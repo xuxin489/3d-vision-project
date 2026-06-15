@@ -1,0 +1,33 @@
+mode: "short_video"
+unknown_id: "__unknown__"
+unknown_label: "未知动作"
+
+local_segmentation:
+  method: "fixed_window_optical_flow"
+  window_seconds: 2.0
+  stride_seconds: 1.0
+  min_observations: 1
+  use_caption_shift: false
+  flow_resize: 64
+  flow_block: 8
+  flow_search: 3
+  flow_std_factor: 1.0
+  min_flow_threshold: 0.05
+
+candidate_generation:
+  use_global_sequence: true
+  use_local_descriptions: false
+  merge_threshold: 0.72
+
+segment_matching:
+  confidence_threshold: 0.35
+
+lightweight_correction:
+  enabled: true
+  merge_threshold: 0.72
+  check_description_mismatch: false
+  allow_new_candidates_from_description: false
+
+short_temporal_smoothing:
+  min_duration: 0.35
+  low_confidence: 0.35

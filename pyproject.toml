@@ -1,0 +1,16 @@
+[project]
+name = "candidate-action-self-correction"
+version = "0.1.0"
+description = "Candidate action self-correction for robot first-person video action parsing."
+requires-python = ">=3.10"
+dependencies = [
+  "numpy>=1.24",
+  "Pillow>=10.0"
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]

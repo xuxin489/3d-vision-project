@@ -1,0 +1,64 @@
+{
+  "episode_id": "toy_robot_tea_001",
+  "task": "make_tea",
+  "global_understanding": {
+    "task_summary": "机器人接近杯子，调整夹爪后抓取杯子，并将杯子移动到右侧后放下。",
+    "rough_action_sequence": ["接近杯子", "抓取杯子", "移动杯子", "放下杯子"]
+  },
+  "observations": [
+    {
+      "time": 0.0,
+      "caption": "机械臂向杯子靠近",
+      "main_object": "杯子",
+      "motion_direction": "toward_object",
+      "gripper_state": "open",
+      "scores": {"接近杯子": 0.76, "抓取杯子": 0.12}
+    },
+    {
+      "time": 1.0,
+      "caption": "夹爪在杯子附近反复微调位置",
+      "main_object": "杯子",
+      "motion_direction": "small_adjustment",
+      "gripper_state": "open",
+      "scores": {"接近杯子": 0.30, "抓取杯子": 0.24}
+    },
+    {
+      "time": 2.0,
+      "caption": "夹爪接触杯子并开始闭合",
+      "main_object": "杯子",
+      "contact_object": "杯子",
+      "motion_direction": "stable",
+      "gripper_state": "closing",
+      "scores": {"抓取杯子": 0.82, "移动杯子": 0.08}
+    },
+    {
+      "time": 3.0,
+      "caption": "杯子被夹爪带动向右移动",
+      "main_object": "杯子",
+      "contact_object": "杯子",
+      "object_state": "moving",
+      "motion_direction": "right",
+      "gripper_state": "closed",
+      "scores": {"移动杯子": 0.78, "放下杯子": 0.10}
+    },
+    {
+      "time": 4.0,
+      "caption": "夹爪打开并将杯子放到桌面",
+      "main_object": "杯子",
+      "contact_object": "杯子",
+      "object_state": "placed",
+      "motion_direction": "down",
+      "gripper_state": "opening",
+      "scores": {"放下杯子": 0.84, "移动杯子": 0.11}
+    },
+    {
+      "time": 5.0,
+      "caption": "机械臂离开杯子，杯子保持静止",
+      "main_object": "杯子",
+      "object_state": "static",
+      "motion_direction": "away",
+      "gripper_state": "open",
+      "scores": {"放下杯子": 0.45}
+    }
+  ]
+}

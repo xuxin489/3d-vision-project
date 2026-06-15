@@ -1,0 +1,140 @@
+{
+  "episode_id": "toy_robot_tea_001",
+  "task": "make_tea",
+  "mode": "short_video_open_vocabulary",
+  "global_understanding": {
+    "task_summary": "机器人接近杯子，调整夹爪后抓取杯子，并将杯子移动到右侧后放下。",
+    "rough_action_sequence": [
+      "接近杯子",
+      "抓取杯子",
+      "移动杯子",
+      "放下杯子"
+    ]
+  },
+  "candidates": [
+    {
+      "id": "接近杯子",
+      "label": "接近杯子",
+      "prerequisites": [],
+      "aliases": [],
+      "source": "global"
+    },
+    {
+      "id": "抓取杯子",
+      "label": "抓取杯子",
+      "prerequisites": [],
+      "aliases": [],
+      "source": "global"
+    },
+    {
+      "id": "移动杯子",
+      "label": "移动杯子",
+      "prerequisites": [],
+      "aliases": [],
+      "source": "global"
+    },
+    {
+      "id": "放下杯子",
+      "label": "放下杯子",
+      "prerequisites": [],
+      "aliases": [],
+      "source": "global"
+    },
+    {
+      "id": "__unknown__",
+      "label": "未知动作",
+      "prerequisites": [],
+      "aliases": [],
+      "source": "system"
+    }
+  ],
+  "segment_proposals": [
+    {
+      "start_time": 0.0,
+      "end_time": 2.0,
+      "start_index": 0,
+      "end_index": 1,
+      "description": "机械臂向杯子靠近；夹爪在杯子附近反复微调位置",
+      "object": "杯子"
+    },
+    {
+      "start_time": 1.0,
+      "end_time": 3.0,
+      "start_index": 1,
+      "end_index": 2,
+      "description": "夹爪在杯子附近反复微调位置；夹爪接触杯子并开始闭合",
+      "object": "杯子"
+    },
+    {
+      "start_time": 2.0,
+      "end_time": 4.0,
+      "start_index": 2,
+      "end_index": 3,
+      "description": "夹爪接触杯子并开始闭合；杯子被夹爪带动向右移动",
+      "object": "杯子"
+    },
+    {
+      "start_time": 3.0,
+      "end_time": 5.0,
+      "start_index": 3,
+      "end_index": 4,
+      "description": "杯子被夹爪带动向右移动；夹爪打开并将杯子放到桌面",
+      "object": "杯子"
+    },
+    {
+      "start_time": 4.0,
+      "end_time": 5.0,
+      "start_index": 4,
+      "end_index": 5,
+      "description": "夹爪打开并将杯子放到桌面；机械臂离开杯子，杯子保持静止",
+      "object": "杯子"
+    }
+  ],
+  "segments": [
+    {
+      "action_id": "接近杯子",
+      "label": "接近杯子",
+      "start_time": 0.0,
+      "end_time": 2.0,
+      "start_index": 0,
+      "end_index": 1,
+      "confidence": 0.53,
+      "object": "杯子",
+      "description": null,
+      "reason": "collapsed overlapping fixed windows"
+    },
+    {
+      "action_id": "抓取杯子",
+      "label": "抓取杯子",
+      "start_time": 2.0,
+      "end_time": 4.0,
+      "start_index": 2,
+      "end_index": 3,
+      "confidence": 0.82,
+      "object": "杯子",
+      "description": null,
+      "reason": "collapsed overlapping fixed windows"
+    },
+    {
+      "action_id": "放下杯子",
+      "label": "放下杯子",
+      "start_time": 4.0,
+      "end_time": 5.0,
+      "start_index": 4,
+      "end_index": 5,
+      "confidence": 0.645,
+      "object": "杯子",
+      "description": null,
+      "reason": "collapsed overlapping fixed windows"
+    }
+  ],
+  "corrections": [],
+  "summary": {
+    "num_observations": 6,
+    "num_candidates": 5,
+    "num_segment_proposals": 5,
+    "num_segments": 3,
+    "num_corrections": 0,
+    "mean_confidence": 0.665
+  }
+}
